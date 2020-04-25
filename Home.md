@@ -24,7 +24,8 @@ Sentiment Analysis on the Twitter data set
 ![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/3.png)
 
 1. Save the model and use the saved model to predict on new text data 
-(ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
+
+(ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing. @realDonaldTrump”)
 
 ![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/4.png)
 
