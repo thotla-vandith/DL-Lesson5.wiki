@@ -15,12 +15,26 @@ Sentiment Analysis on the Twitter data set
 3. Use case: Sentiment Analysis on the Twitter data set
 
 #### In-class programming:
+(Given in class)
+
+![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/1.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/2.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/3.png)
 
 1. Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
-    
+
+![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/4.png)
 
 2. Apply GridSearchCV on the source code provided in the class
- 
+
+![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/5.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/6.png)
 
 3. Apply the code on spamdata set available in the source code (text classification on the spam.csvdata set)
  
+![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/7.png)
+
+![](https://github.com/thotla-vandith/DL-Lesson5/blob/master/8.png)
